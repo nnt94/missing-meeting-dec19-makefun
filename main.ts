@@ -13,12 +13,17 @@
 // consequences, and "fresh dread" is the punchline: the fear is not
 // avoided, just postponed and savoured. It is a line an employee could
 // actually say to a boss, one sentence, comfortably under 20 words.
+// Revision pass (19/12/2026): re-read against the crowded clusters and
+// kept the line unchanged — "completely forgot" is the honest admission
+// that separates it from the alibi lines, and the semicolon pivot into
+// spoiler language is where the joke turns, so no word was cut.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname } from "node:path";
 
 const line =
   "I completely forgot, so no spoilers please; I want to experience every decision with fresh dread.";
 
+// Gate: a single English sentence of at most 20 words (line is 16).
 const LIMIT = 20;
 const words = line.trim().split(/\s+/);
 if (words.length < 1 || words.length > LIMIT) {
